@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- SEO & Indexing -->
+    <title>CDD PWA | Next-Gen Progressive Web Experience</title>
+    <meta name="description" content="Experience the future of web applications with CDD PWA. High-performance, offline-capable, and seamlessly integrated into your workflow.">
+    <meta name="keywords" content="CDD PWA, Progressive Web App, Web Application, High Performance Web, PWA Demo">
+    <link rel="canonical" href="https://cdd-pwa.kro.kr/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cdd-pwa.kro.kr/">
+    <meta property="og:title" content="CDD PWA | Next-Gen Progressive Web Experience">
+    <meta property="og:description" content="Installable, lightning-fast, and always ready. Discover the power of the modern web at CDD PWA.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&h=630&q=80">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://cdd-pwa.kro.kr/">
+    <meta property="twitter:title" content="CDD PWA | Next-Gen Progressive Web Experience">
+    <meta property="twitter:description" content="Experience the future of web applications with CDD PWA.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&h=630&q=80">
+
+    <!-- PWA Basic Support -->
+    <meta name="theme-color" content="#6366f1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+
+        :root {
+            --pwa-indigo: #6366f1;
+            --pwa-bg: #0f172a;
+        }
+
+        body {
+            background-color: var(--pwa-bg);
+            color: #f8fafc;
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        h1, h2, .font-display {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .app-shadow {
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        .gradient-border {
+            position: relative;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 24px;
+        }
+
+        .gradient-border::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: 24px;
+            padding: 2px;
+            background: linear-gradient(135deg, #6366f1, #a855f7);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+        }
+
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-indigo-500 rounded-lg flex items-center justify-center shadow-lg shadow-indigo-500/30">
+                    <i class="fa-solid fa-layer-group text-white text-xs"></i>
+                </div>
+                <span class="text-xl font-bold font-display tracking-tight">CDD<span class="text-indigo-400">PWA</span></span>
+            </div>
+            <button onclick="showToast('Install feature coming soon')" class="text-indigo-400 font-semibold text-sm px-4 py-1.5 rounded-full border border-indigo-500/30 hover:bg-indigo-500/10 transition-all">
+                Install App
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        <!-- Hero -->
+        <section class="relative pt-16 pb-24 px-6 overflow-hidden">
+            <!-- Background Glow -->
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-2xl h-96 bg-indigo-600/20 blur-[120px] pointer-events-none rounded-full"></div>
+
+            <div class="max-w-7xl mx-auto text-center relative z-10">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-[10px] font-bold uppercase tracking-widest mb-6">
+                    <i class="fa-solid fa-circle-check"></i> v2.4 Release
+                </div>
+                
+                <h1 class="text-4xl md:text-7xl font-bold mb-6 tracking-tight leading-tight">
+                    Your Web, <br/>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">Reimagined.</span>
+                </h1>
+                
+                <p class="max-w-xl mx-auto text-slate-400 text-lg mb-10 leading-relaxed">
+                    Bridging the gap between the speed of the web and the power of native apps. Secure, lightweight, and incredibly fast.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center mb-16">
+                    <button class="px-8 py-4 bg-indigo-600 hover:bg-indigo-500 text-white rounded-2xl font-bold text-lg shadow-lg shadow-indigo-600/20 transition-all">
+                        Launch Dashboard
+                    </button>
+                    <button class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-2xl font-bold text-lg transition-all">
+                        Documentation
+                    </button>
+                </div>
+
+                <!-- App Preview Mockup -->
+                <div class="max-w-4xl mx-auto animate-float">
+                    <div class="gradient-border p-2 app-shadow">
+                        <img src="https://images.unsplash.com/photo-1614332287897-cdc485fa562d?auto=format&fit=crop&w=1200&q=80" alt="App Interface" class="rounded-[22px] w-full border border-white/5">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section class="py-12 px-6 border-y border-white/5 bg-white/[0.02]">
+            <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-3xl font-bold text-white mb-1">0.8s</div>
+                    <div class="text-xs text-slate-500 uppercase tracking-widest font-semibold">Load Time</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-white mb-1">100/100</div>
+                    <div class="text-xs text-slate-500 uppercase tracking-widest font-semibold">Lighthouse</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-white mb-1">Offline</div>
+                    <div class="text-xs text-slate-500 uppercase tracking-widest font-semibold">Ready State</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-white mb-1">AES-256</div>
+                    <div class="text-xs text-slate-500 uppercase tracking-widest font-semibold">Encryption</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-slate-500 text-xs font-medium uppercase tracking-[0.2em]">
+                CDD-PWA.KRO.KR &bull; <span id="year"></span>
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="text-slate-500 hover:text-indigo-400 transition-colors"><i class="fa-brands fa-github text-lg"></i></a>
+                <a href="#" class="text-slate-500 hover:text-indigo-400 transition-colors"><i class="fa-brands fa-discord text-lg"></i></a>
+                <a href="#" class="text-slate-500 hover:text-indigo-400 transition-colors"><i class="fa-brands fa-x-twitter text-lg"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Component -->
+    <div id="toast" class="fixed bottom-8 left-1/2 -translate-x-1/2 px-6 py-3 bg-white text-slate-900 rounded-full font-bold text-sm shadow-2xl opacity-0 pointer-events-none transition-all transform translate-y-4">
+    </div>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
